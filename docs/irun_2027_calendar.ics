@@ -2,844 +2,844 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270516
-DESCRIPTION:4ο Παλλήνιος Δρόμος\nLocation: Παλλήνη\nDistances: 10k\, 5k\, 1k\nMore info: https://raceid.com/el/races/15545/about
-LOCATION:Παλλήνη
-SUMMARY:4ο Παλλήνιος Δρόμος
-UID:97d2ab2d-db34-40de-b388-89abfd695916@97d2.org
-URL:https://raceid.com/el/races/15545/about
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270417
-DESCRIPTION:7ο Moschopodi Trail Festival\nLocation: 17-18/4\nDistances: Θήβα\, 25k\, 11k – Πεζοπορία 8k – Παιδικός 1k – Mountain bike 30km\, 15k\, kids 1\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:17-18/4
-SUMMARY:7ο Moschopodi Trail Festival
-UID:db674c78-d663-4536-a25a-523e292895f6@db67.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270703
-DESCRIPTION:14ο Κρόνιο Πέρασμα\nLocation: Αγιος Πέτρος Κυνουρίας\nDistances: 68k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αγιος Πέτρος Κυνουρίας
-SUMMARY:14ο Κρόνιο Πέρασμα
-UID:1d3e23f5-9d55-4d2d-98e2-5351ea048499@1d3e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271024
-DESCRIPTION:8ος Δρόμος της Νίκης\nLocation: Καλπάκι Ιωαννίνων\nDistances: 21k\, 9k\, 4.2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Καλπάκι Ιωαννίνων
-SUMMARY:8ος Δρόμος της Νίκης
-UID:0c949f35-40e7-42b1-b9c4-ee164a74142e@0c94.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271017
-DESCRIPTION:11ος Δρόμος του Γιοφυριού\nLocation: Αρτα\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αρτα
-SUMMARY:11ος Δρόμος του Γιοφυριού
-UID:98679c46-ac31-47e0-97c9-c3d8d9783d1a@9867.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:27ος Δρόμος Βουνού Υμηττού\nLocation: Παπάγου\nDistances: 21k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Παπάγου
-SUMMARY:27ος Δρόμος Βουνού Υμηττού
-UID:0586a710-f0ac-4387-b02d-4c68139310e0@0586.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270918
-DESCRIPTION:2ος Ημιμαραθώνιος «Νικηταράς»\nLocation: Τρίπολη\nDistances: 21k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Τρίπολη
-SUMMARY:2ος Ημιμαραθώνιος «Νικηταράς»
-UID:03452d6a-f9f3-4202-829c-9b3cdb55f5cf@0345.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270425
-DESCRIPTION:11ο Sougliani Trail\nLocation: Θεσσαλονίκη\nDistances: 50k\, 25k\, 13k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Θεσσαλονίκη
-SUMMARY:11ο Sougliani Trail
-UID:8773f46b-5eae-4daf-8a31-0b2eb57b8fd1@8773.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270214
-DESCRIPTION:12ο Τρέχω Για την Καρδιά του Παιδιού Fodele Run\nLocation: Φόδελε Ηρακλείου Κρήτης\nDistances: 10\, 5k\, 7k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Φόδελε Ηρακλείου Κρήτης
-SUMMARY:12ο Τρέχω Για την Καρδιά του Παιδιού Fodele Run
-UID:10349d53-caa8-4f9d-b185-7fc215140935@1034.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:2ος Μαραθώνιος Ηπείρου «Βασιλιάς Πύρρος»\nLocation: Αρτα\nDistances: 42k\, 10k\, 5k\nMore info: https://epirusmarathon.gr/stis-4-apriliou-2027-o-2os-marathonios-ipeirou-vasilias-pyrros/
-LOCATION:Αρτα
-SUMMARY:2ος Μαραθώνιος Ηπείρου «Βασιλιάς Πύρρος»
-UID:afcd3281-1437-47ad-86f1-c50b02da36d8@afcd.org
-URL:https://epirusmarathon.gr/stis-4-apriliou-2027-o-2os-marathonios-ipeirou-vasilias-pyrros/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:29ος Cyprus Marathon\nLocation: Πάφος\nDistances: 42k\, 21k\, 10k\, 5k\nMore info: https://www.logicomcyprusmarathon.com/
-LOCATION:Πάφος
-SUMMARY:29ος Cyprus Marathon
-UID:bd44ad75-ad35-42d4-bcc6-d6251f172b5e@bd44.org
-URL:https://www.logicomcyprusmarathon.com/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271003
-DESCRIPTION:9ος Ηράκλειος Αθλος\nLocation: Ερύμανθος\nDistances: οικισμός Μίχα-Τσαπουρνιά Αχαΐας\, 21k\, 9k\, 5k\, 2k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ερύμανθος
-SUMMARY:9ος Ηράκλειος Αθλος
-UID:59eec400-384e-4b22-940f-5fccad2b1770@59ee.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:3ο Helicon Mountain Race by Salomon\nLocation: 3-4/4\nDistances: 38k\, 26k\, 14k\, 5.6k\, 2k\nMore info: https://irunmag.gr/races/trail/3o-helicon-mountain-race/
-LOCATION:3-4/4
-SUMMARY:3ο Helicon Mountain Race by Salomon
-UID:5d1d512d-c372-45c1-8d79-a614ba2ed896@5d1d.org
-URL:https://irunmag.gr/races/trail/3o-helicon-mountain-race/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270828
-DESCRIPTION:MAMALI BLACK YARD ULTRA\nLocation: Μάμαλη Βερδικούσιας\nDistances: 6\, 7k ανά ώρα\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μάμαλη Βερδικούσιας
-SUMMARY:MAMALI BLACK YARD ULTRA
-UID:02c95cd0-75a5-4b57-9d22-fba7fbcb7f4f@02c9.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270425
-DESCRIPTION:9ο Kissavos Mountain Race\nLocation: Αγιά Λάρισας\nDistances: 40k\, 21k\, 12k\, 1\, 5k\nMore info: https://irunmag.gr/news/9o-kissavos-marathon-race/
-LOCATION:Αγιά Λάρισας
-SUMMARY:9ο Kissavos Mountain Race
-UID:d232f87a-2a46-4122-a124-d6df8d3911cc@d232.org
-URL:https://irunmag.gr/news/9o-kissavos-marathon-race/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270321
-DESCRIPTION:4ος Παράκτιος Ημιμαραθώνιος Θερμαϊκού «Αντώνης Ματζάρης»\nLocation: Νέοι Επιβάτες Θεσσαλονίκης\nDistances: 21k\, 10k\, 5k\, 1\, 6k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Νέοι Επιβάτες Θεσσαλονίκης
-SUMMARY:4ος Παράκτιος Ημιμαραθώνιος Θερμαϊκού «Αντώνης Ματζάρης»
-UID:bdc91748-cdb0-4dd6-9832-87a2bd158076@bdc9.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270221
-DESCRIPTION:9ο Trail Φανερωμένης Χιλιομοδίου\nLocation: Χιλιομόδι Κορινθίας\nDistances: 23k\, 10.5k\, 6k\, 2\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Χιλιομόδι Κορινθίας
-SUMMARY:9ο Trail Φανερωμένης Χιλιομοδίου
-UID:eb77ceab-c958-4e4c-9c1c-a4c1d4650f34@eb77.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:Tsaritsani Trails\nLocation: Τσαριτσάνη Θεσσαλίας\nDistances: 32k\, 17k\, 9k\, 1k\nMore info: https://irunmag.gr/news/tsaritsani-trails-2027/
-LOCATION:Τσαριτσάνη Θεσσαλίας
-SUMMARY:Tsaritsani Trails
-UID:0a8f267b-15ad-46f5-8949-17bdd39d73df@0a8f.org
-URL:https://irunmag.gr/news/tsaritsani-trails-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270609
-DESCRIPTION:4 Ultra Summits TihioRace\nLocation: Τείχιο Φωκίδας\nDistances: 320k\nMore info: https://irunmag.gr/races/ultra/4ultra-summits-tihiorace/
-LOCATION:Τείχιο Φωκίδας
-SUMMARY:4 Ultra Summits TihioRace
-UID:9d0c6851-77dc-4174-bee9-90b6a8d63207@9d0c.org
-URL:https://irunmag.gr/races/ultra/4ultra-summits-tihiorace/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270509
-DESCRIPTION:16ος Ιπποκράτειος Δρόμος\nLocation: Λάρισα\nDistances: 10k\, 3k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Λάρισα
-SUMMARY:16ος Ιπποκράτειος Δρόμος
-UID:8a071a55-98c0-472f-9dac-dc8a03b8c53d@8a07.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270221
-DESCRIPTION:10ο Γεντίκι Trail\nLocation: Γεντίκι Λάρισας\nDistances: 21k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Γεντίκι Λάρισας
-SUMMARY:10ο Γεντίκι Trail
-UID:66ecf5c9-273a-448a-9c22-9884dcd5d1b0@66ec.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270418
-DESCRIPTION:12ος Μαραθώνιος Ρόδου\nLocation: Ρόδος\nDistances: 42k\, 21k\, 10k\, 5k\, 600μ.\nMore info: https://irunmag.gr/races/road/12os-marathonios-rodou/
-LOCATION:Ρόδος
-SUMMARY:12ος Μαραθώνιος Ρόδου
-UID:672bd315-2239-4346-ac6a-005eff852aed@672b.org
-URL:https://irunmag.gr/races/road/12os-marathonios-rodou/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DESCRIPTION:11ος Μαραθώνιος Ναυπλίου\nLocation: Ναύπλιο\nDistances: 42k\, 21k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/11os-marathonios-nafpliou/
-LOCATION:Ναύπλιο
-SUMMARY:11ος Μαραθώνιος Ναυπλίου
-UID:14fd1037-f8d2-4507-8e68-943690395925@14fd.org
-URL:https://irunmag.gr/races/road/11os-marathonios-nafpliou/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270411
-DESCRIPTION:5ος Ημιμαραθώνιος Πάτρας\nLocation: Πάτρα\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/5os-imimarathonios-patras/
-LOCATION:Πάτρα
-SUMMARY:5ος Ημιμαραθώνιος Πάτρας
-UID:ee2105c6-5613-4e69-a8ec-b3898c79f9e9@ee21.org
-URL:https://irunmag.gr/races/road/5os-imimarathonios-patras/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270905
-DESCRIPTION:Δρόμος Μάχη Μαραθώνα\nLocation: Μαραθώνας\nDistances: 30k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μαραθώνας
-SUMMARY:Δρόμος Μάχη Μαραθώνα
-UID:a2172012-bcf8-4a1d-862b-ade195d56b5c@a217.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270418
-DESCRIPTION:10ος Αγώνας Πεδίου Αρεως «Στις Γειτονιές της Αθήνας»\nLocation: Αθήνα\nDistances: 10k\, 5k\, 1\, 3k\nMore info: https://irunmag.gr/races/road/10os-agonas-pediou-areos/
-LOCATION:Αθήνα
-SUMMARY:10ος Αγώνας Πεδίου Αρεως «Στις Γειτονιές της Αθήνας»
-UID:5029effc-f248-42d0-ab5f-5d3a17bc0d6e@5029.org
-URL:https://irunmag.gr/races/road/10os-agonas-pediou-areos/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270516
-DESCRIPTION:7ος Αγώνας Δρόμου Φαλανναίων\nLocation: Φαλάνη Λάρισας\nDistances: 21k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Φαλάνη Λάρισας
-SUMMARY:7ος Αγώνας Δρόμου Φαλανναίων
-UID:9bf0961f-e436-42b0-ba9a-6c08998688fa@9bf0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:19ος Μαραθώνιος Λεμεσού\nLocation: Λεμεσός\nDistances: 42k\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/travel/limassol-marathon/
-LOCATION:Λεμεσός
-SUMMARY:19ος Μαραθώνιος Λεμεσού
-UID:ad454f86-1ca0-4bb6-b54c-52761bae2a14@ad45.org
-URL:https://irunmag.gr/travel/limassol-marathon/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270509
-DESCRIPTION:Corfu Mountain Trail\nLocation: Κέρκυρα\nDistances: 103k\, 44k\, 24k\, 12k\nMore info: https://corfumountaintrail.com/el/archiki/
-LOCATION:Κέρκυρα
-SUMMARY:Corfu Mountain Trail
-UID:0e9151ef-eab1-4072-974d-0ddfc3b42c02@0e91.org
-URL:https://corfumountaintrail.com/el/archiki/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:The Mudland\nLocation: Λιβαδερό Δράμας\nDistances: 18k\nMore info: https://irunmag.gr/races/trail/the-mudland/
-LOCATION:Λιβαδερό Δράμας
-SUMMARY:The Mudland
-UID:0cb53058-62e1-4d4a-9a7e-065eb6ad6c1b@0cb5.org
-URL:https://irunmag.gr/races/trail/the-mudland/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270307
-DESCRIPTION:13ο Kavala Trail Run\nLocation: Καβάλα\nDistances: 27k\, 13k\, 5\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Καβάλα
-SUMMARY:13ο Kavala Trail Run
-UID:f052c597-9490-4eed-a70b-49e00650ef7c@f052.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270919
-DESCRIPTION:2ος Διεθνής Διπλός Μαραθώνιος Δρόμος «Γιάννης Κούρος»\nLocation: Τρίπολη\nDistances: 84k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Τρίπολη
-SUMMARY:2ος Διεθνής Διπλός Μαραθώνιος Δρόμος «Γιάννης Κούρος»
-UID:2a4dd42e-0b4d-4a2b-b3ce-14a5def9fff6@2a4d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:Dirfys Trail Run 2027\nLocation: 9-10/1\nDistances: Στενή Ευβοίας\, 30k\, 15k\, 5k\, 4k downhill\, 1k\nMore info: https://irunmag.gr/news/6o-dirfys-trail-run/
-LOCATION:9-10/1
-SUMMARY:Dirfys Trail Run 2027
-UID:3172cd79-7950-45ce-9ebe-f171bae1a028@3172.org
-URL:https://irunmag.gr/news/6o-dirfys-trail-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:28ος Αγώνας Αλσους Δαφνίου\nLocation: Δαφνί\nDistances: 10k\nMore info: https://irunmag.gr/races/road/27os-agonas-alsos-dafniou-10-ianouariou-2027/
-LOCATION:Δαφνί
-SUMMARY:28ος Αγώνας Αλσους Δαφνίου
-UID:85dda3d5-0502-44b2-b2bc-58cfb659640b@85dd.org
-URL:https://irunmag.gr/races/road/27os-agonas-alsos-dafniou-10-ianouariou-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:6ο Koumaria Trail Series\nLocation: Πετρωτό Πατρών\nDistances: 75k\, 40\, 5k\, 22k\, 12k\, 4k\, 1k\nMore info: https://irunmag.gr/races/trail/6o-koumaria-trail-series/
-LOCATION:Πετρωτό Πατρών
-SUMMARY:6ο Koumaria Trail Series
-UID:dc53b08f-3725-4c3e-a433-28f57bfa37d8@dc53.org
-URL:https://irunmag.gr/races/trail/6o-koumaria-trail-series/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:2ο All Terrain Ultra Race Ioannina\nLocation: Ιωάννινα\nDistances: 12h\, 6h\, 3h\, 10k\, 5k\, 1k\, 400μ.\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ιωάννινα
-SUMMARY:2ο All Terrain Ultra Race Ioannina
-UID:958373ae-f493-4b1c-b938-57db51ca2f33@9583.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DESCRIPTION:5ο Cretan Backyard Ultra\nLocation: Βορίτσι Ηρακλείου\nDistances: 6\, 7k ανά ώρα\nMore info: https://irunmag.gr/races/ultra/5o-cretan-backyard-ultra/
-LOCATION:Βορίτσι Ηρακλείου
-SUMMARY:5ο Cretan Backyard Ultra
-UID:0e80a1fb-27ad-4ff4-897d-3fa124c84fb4@0e80.org
-URL:https://irunmag.gr/races/ultra/5o-cretan-backyard-ultra/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DESCRIPTION:3ο Amanitis Trail\nLocation: Αυγώνυμα Χίου\nDistances: 40k\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αυγώνυμα Χίου
-SUMMARY:3ο Amanitis Trail
-UID:958ec476-4274-4f62-90b4-4d8a99205489@958e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270103
-DESCRIPTION:13ος Ημιμαραθώνιος Ευρώτα\nLocation: Περιστέρι Λακωνίας\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/imimarathonios-evrota/
-LOCATION:Περιστέρι Λακωνίας
-SUMMARY:13ος Ημιμαραθώνιος Ευρώτα
-UID:ab43da7b-fe1d-43a8-809e-c545f7ce64e9@ab43.org
-URL:https://irunmag.gr/races/road/imimarathonios-evrota/
+DTSTART;VALUE=DATE:20270619
+DESCRIPTION:2ο Chios Night Run\nLocation: Κώμη Χίου\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Κώμη Χίου
+SUMMARY:2ο Chios Night Run
+UID:6fdc1a15-edd3-43fc-bb07-006c3c261aa7@6fdc.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270207
 DESCRIPTION:8ο Atlas Trail Running\nLocation: Μαλακάσα\nDistances: 24k\, 11k\, 6k\nMore info: https://irunmag.gr/race-calendar-2027
 LOCATION:Μαλακάσα
 SUMMARY:8ο Atlas Trail Running
-UID:a041c210-7ec1-4868-8ccd-30a1625b12e6@a041.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270307
-DESCRIPTION:11ο Chios Women Run\nLocation: Χίος\nDistances: 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Χίος
-SUMMARY:11ο Chios Women Run
-UID:75694ea8-d24b-4eb0-bc1e-419847556cab@7569.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:21ος Μαραθώνιος «Μέγας Αλέξανδρος»\nLocation: Θεσσαλονίκη\nDistances: 42k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/21os-marathonios-megas-alexandros/
-LOCATION:Θεσσαλονίκη
-SUMMARY:21ος Μαραθώνιος «Μέγας Αλέξανδρος»
-UID:354ff0cd-8b6e-4ec3-a428-cfbc8607d122@354f.org
-URL:https://irunmag.gr/races/road/21os-marathonios-megas-alexandros/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270411
-DESCRIPTION:11ος Μαραθώνιος Κρήτης\nLocation: Χανιά\nDistances: 42k\, 10k\, 5k\, 2\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Χανιά
-SUMMARY:11ος Μαραθώνιος Κρήτης
-UID:35a674d6-0443-430f-958c-6724d1b6029e@35a6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270619
-DESCRIPTION:2ο Chios Night Run\nLocation: Κώμη Χίου\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Κώμη Χίου
-SUMMARY:2ο Chios Night Run
-UID:dca0ea0a-0387-4053-8792-00e56d1bf1bb@dca0.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270508
-DESCRIPTION:ROC 50 Miles\nLocation: Δασικό Χωριό Ερυμάνθου\nDistances: Ξάνθη\, 89\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Δασικό Χωριό Ερυμάνθου
-SUMMARY:ROC 50 Miles
-UID:f2217b99-de60-4b3f-ae93-1d399a306d71@f221.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271114
-DESCRIPTION:44ος Αυθεντικός Μαραθώνιος\nLocation: 13-14/11\nDistances: Αθήνα\, 42k\, 10k\, 5k\, 1k\nMore info: https://www.athensauthenticmarathon.gr/
-LOCATION:13-14/11
-SUMMARY:44ος Αυθεντικός Μαραθώνιος
-UID:d4268276-c88c-4f44-a8a3-96850d6a01cd@d426.org
-URL:https://www.athensauthenticmarathon.gr/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271003
-DESCRIPTION:Ημιμαραθώνιος Κρήτης\nLocation: Αρκαλοχώρι Ηρακλείου\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://www.cretehalfmarathon.com/
-LOCATION:Αρκαλοχώρι Ηρακλείου
-SUMMARY:Ημιμαραθώνιος Κρήτης
-UID:f36ce0fd-f7a9-4d85-8da2-8144c3148f1b@f36c.org
-URL:https://www.cretehalfmarathon.com/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270925
-DESCRIPTION:45ο Σπάρταθλον\nLocation: 25-26/9\nDistances: Αθήνα – Σπάρτη\, 246k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:25-26/9
-SUMMARY:45ο Σπάρταθλον
-UID:9fadbc30-a664-4d94-8994-627fa761d7c2@9fad.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270515
-DESCRIPTION:5ο Lake Plastiras Trail\nLocation: 15-16/5\nDistances: Λίμνη Πλαστήρα\, Καρδίτσα\, 42k\, 23k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:15-16/5
-SUMMARY:5ο Lake Plastiras Trail
-UID:58bb9685-c53e-48c0-83ee-3b315eb96e34@58bb.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:Malles Nature Run\nLocation: Μάλλες Ιεράπετρας\nDistances: 10k\, 5k\, 750μ.\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μάλλες Ιεράπετρας
-SUMMARY:Malles Nature Run
-UID:a9343384-5bfe-4a76-ad35-71c0fb576a4e@a934.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270619
-DESCRIPTION:2ο Volos Full Moon Run\nLocation: Βόλος\nDistances: 5k\, 500μ.\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Βόλος
-SUMMARY:2ο Volos Full Moon Run
-UID:972d09e1-b3d1-46c6-b788-688797aad6b8@972d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:3ος Αγώνας Μηδενικών Διακρίσεων\nLocation: Ολυμπιακό Στάδιο\nDistances: 5k\, 1k\, 1k ΑμεΑ\nMore info: https://irunmag.gr/news/3o-zero-discrimination-run/
-LOCATION:Ολυμπιακό Στάδιο
-SUMMARY:3ος Αγώνας Μηδενικών Διακρίσεων
-UID:a4c8fc2c-7a00-48e3-a1df-d54148e86fd5@a4c8.org
-URL:https://irunmag.gr/news/3o-zero-discrimination-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:8ο Arkoudilas Trail – Bouris Challenge\nLocation: Κάβος Λευκίμμης\nDistances: Κέρκυρα\, 21k\, 10k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Κάβος Λευκίμμης
-SUMMARY:8ο Arkoudilas Trail – Bouris Challenge
-UID:023c7a2e-2028-4754-b121-96c7cc0320dc@023c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270516
-DESCRIPTION:5ο Axios Running Festival\nLocation: Γέφυρα Θεσσαλονίκης\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Γέφυρα Θεσσαλονίκης
-SUMMARY:5ο Axios Running Festival
-UID:1f85889e-6a81-437c-a27f-8690fbe7e63f@1f85.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270925
-DESCRIPTION:EXIT HERO 25-26 ’27 MVP TV\nLocation: Αγιοι Απόστολοι Καλάμου – Μαυροβούνι Βαρνάβα\nDistances: 5K\, 10K\, 16K\, 23K\, 32K\, 42K\, 53K\nMore info: https://irunmag.gr/races/trail/exit-hero-25-26-27-mvp-tv/
-LOCATION:Αγιοι Απόστολοι Καλάμου – Μαυροβούνι Βαρνάβα
-SUMMARY:EXIT HERO 25-26 ’27 MVP TV
-UID:d2201f63-72e7-49b5-881a-0ec9a393c46e@d220.org
-URL:https://irunmag.gr/races/trail/exit-hero-25-26-27-mvp-tv/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:16ος Αγώνας «Ιωάννης Καποδίστριας»\nLocation: Αίγινα\nDistances: 21k\, 10k\, 3k\nMore info: https://irunmag.gr/races/road/16os-agonas-dromou-ioannis-kapodistrias-stis-24-ianouariou-2027/
-LOCATION:Αίγινα
-SUMMARY:16ος Αγώνας «Ιωάννης Καποδίστριας»
-UID:e6b36294-a8d1-479e-af03-fb857c284f09@e6b3.org
-URL:https://irunmag.gr/races/road/16os-agonas-dromou-ioannis-kapodistrias-stis-24-ianouariou-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270718
-DESCRIPTION:16ο Zagori Mountain Running\nLocation: Τσεπέλοβο Ιωαννίνων\nDistances: 60k\, 33k\, 21k\, 10k\, 5k\, 1k\nMore info: https://www.zagorirace.gr/
-LOCATION:Τσεπέλοβο Ιωαννίνων
-SUMMARY:16ο Zagori Mountain Running
-UID:57eb6e58-6df8-4aeb-8c97-195f7186d256@57eb.org
-URL:https://www.zagorirace.gr/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:Ρέτζακας Trail Run\nLocation: Πλοκαμιανά Ιναχωρίου Χανίων\nDistances: 24\, 5k\, 6\, 8k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Πλοκαμιανά Ιναχωρίου Χανίων
-SUMMARY:Ρέτζακας Trail Run
-UID:9c412410-05df-4379-b29a-86bb02e7877d@9c41.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270822
-DESCRIPTION:15ος Ημιμαραθώνιος Χίου\nLocation: Χίος\nDistances: 21k\, 10k\, 5k\, 1\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Χίος
-SUMMARY:15ος Ημιμαραθώνιος Χίου
-UID:24c51a29-a562-41c5-a87b-a08ff8820f0b@24c5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-DESCRIPTION:SNF First Run\nLocation: Καλλιθέα\nDistances: 3k\nMore info: https://irunmag.gr/races/road/snf-first-run-2027/
-LOCATION:Καλλιθέα
-SUMMARY:SNF First Run
-UID:0abb5d1b-ee59-46cd-9511-00e5c63c86ea@0abb.org
-URL:https://irunmag.gr/races/road/snf-first-run-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DESCRIPTION:11ος Ημιμαραθώνιος Βόλου\nLocation: Βόλος\nDistances: 21k\, 10k\, 5k\, 1\, 6k\, 500μ.\nMore info: https://irunmag.gr/races/road/11os-imimarathonios-volou/
-LOCATION:Βόλος
-SUMMARY:11ος Ημιμαραθώνιος Βόλου
-UID:cb2cfd57-8c67-4024-a6ba-ad763f829d67@cb2c.org
-URL:https://irunmag.gr/races/road/11os-imimarathonios-volou/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270221
-DESCRIPTION:12ο Lycabettus Run\nLocation: Αθήνα\nDistances: 11k\, 9k\, 5\, 5k\, 4k\nMore info: https://irunmag.gr/races/road-trail/12o-lycabettus-run/
-LOCATION:Αθήνα
-SUMMARY:12ο Lycabettus Run
-UID:deb0c96d-bc5c-4b1c-8b93-3766cb229957@deb0.org
-URL:https://irunmag.gr/races/road-trail/12o-lycabettus-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270314
-DESCRIPTION:Serres Circuit Run\nLocation: 12-14/3\nDistances: Σέρρες\, 24h\, 12h\, 6h\, 6k\nMore info: https://serrescircuitrun.gr/
-LOCATION:12-14/3
-SUMMARY:Serres Circuit Run
-UID:6193f102-1c19-4d22-b190-0a01bf527399@6193.org
-URL:https://serrescircuitrun.gr/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:2ος Ημιμαραθώνιος Γυθείου «Δημήτρης Θεοδωρακάκος»\nLocation: Γύθειο\nDistances: 21k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/2os-imimarathonios-gytheiou/
-LOCATION:Γύθειο
-SUMMARY:2ος Ημιμαραθώνιος Γυθείου «Δημήτρης Θεοδωρακάκος»
-UID:cd77eb53-0ea2-4aad-9156-2e5c93bf0367@cd77.org
-URL:https://irunmag.gr/races/road/2os-imimarathonios-gytheiou/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270605
-DESCRIPTION:12ο Tinos Running Experience\nLocation: Τήνος\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/12th-tinos-running-experience/
-LOCATION:Τήνος
-SUMMARY:12ο Tinos Running Experience
-UID:433da92e-9a8f-45d3-a84b-1c42510aebed@433d.org
-URL:https://irunmag.gr/races/road/12th-tinos-running-experience/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270404
-DESCRIPTION:11ος Αραφήνειος Δρόμος\nLocation: Ραφήνα\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/11os-arafineios-dromos/
-LOCATION:Ραφήνα
-SUMMARY:11ος Αραφήνειος Δρόμος
-UID:3770286a-d2cd-4270-a5f9-4bc87f5070c9@3770.org
-URL:https://irunmag.gr/races/road/11os-arafineios-dromos/
+UID:05ef1f73-5453-4c2a-859d-06af814e4b34@05ef.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270425
 DESCRIPTION:2ο Φάλανθος Trail\nLocation: Αλωνίσταινα Αρκαδίας\nDistances: 29k\, 11k\nMore info: https://irunmag.gr/races/trail/2o-falanthos-trail/
 LOCATION:Αλωνίσταινα Αρκαδίας
 SUMMARY:2ο Φάλανθος Trail
-UID:4cb5d809-c7a1-4e3e-acf4-d28845deec8b@4cb5.org
+UID:86af8e04-8b97-440e-8c56-924285171bd0@86af.org
 URL:https://irunmag.gr/races/trail/2o-falanthos-trail/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270520
-DESCRIPTION:1ος Δρόμος Ελευθερίας\nLocation: Μεσολόγγι-Ναύπλιο\nDistances: 440k\, 80k\, 20k\, 8k\, 1k\nMore info: https://irunmag.gr/news/1os-dromos-eleftherias-2027/
-LOCATION:Μεσολόγγι-Ναύπλιο
-SUMMARY:1ος Δρόμος Ελευθερίας
-UID:241373e5-c1a4-42e9-a36a-80067be1b458@2413.org
-URL:https://irunmag.gr/news/1os-dromos-eleftherias-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270530
-DESCRIPTION:15ο Ursa Trail\nLocation: Μέτσοβο\nDistances: 28-30/5\, 40k\, 21k\, 11k\, 4\, 6k\nMore info: https://www.ursatrail.gr/
-LOCATION:Μέτσοβο
-SUMMARY:15ο Ursa Trail
-UID:2a273346-147a-4624-bd84-19fcbf46da5a@2a27.org
-URL:https://www.ursatrail.gr/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DESCRIPTION:4ος Αγώνας Δρόμου «Συν-Εκκίνηση»\nLocation: Ανω Λιόσια\nDistances: 10k\, 5k\, 2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ανω Λιόσια
-SUMMARY:4ος Αγώνας Δρόμου «Συν-Εκκίνηση»
-UID:c00d4027-c592-4a1c-8419-b4fe9c7ac255@c00d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270509
-DESCRIPTION:3o Sithonia Trail Run\nLocation: Νέος Μαρμαράς Χαλκιδικής\nDistances: 23k\, 11\, 5k\, 800μ.\nMore info: https://irunmag.gr/races/trail/3rd-sithonia-trail-run/
-LOCATION:Νέος Μαρμαράς Χαλκιδικής
-SUMMARY:3o Sithonia Trail Run
-UID:91a33db7-2ac9-47f3-980d-d70f73863dae@91a3.org
-URL:https://irunmag.gr/races/trail/3rd-sithonia-trail-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:2οι Ορεινοί Αγώνες Θρυπτής Λασιθίου\nLocation: Θρυπτή Λασιθίου\nDistances: 17.2k\, 5k\, 800μ.\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Θρυπτή Λασιθίου
-SUMMARY:2οι Ορεινοί Αγώνες Θρυπτής Λασιθίου
-UID:f6d57723-108a-4716-8d32-e199b7fd596c@f6d5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:8ος Βυζαντινός Αγώνας\nLocation: Μέγαρα\nDistances: 50k\nMore info: https://irunmag.gr/races/ultra/8os-vyzantinos/
-LOCATION:Μέγαρα
-SUMMARY:8ος Βυζαντινός Αγώνας
-UID:63cb8b66-2981-4b91-965e-3afad72f71b4@63cb.org
-URL:https://irunmag.gr/races/ultra/8os-vyzantinos/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270214
-DESCRIPTION:25ος Δρόμος Αργολικού Κόλπου\nLocation: Ναύπλιο\nDistances: 15\, 3k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ναύπλιο
-SUMMARY:25ος Δρόμος Αργολικού Κόλπου
-UID:63cd990e-189d-4793-84e5-8d77df252721@63cd.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270515
-DESCRIPTION:9ος Αγώνας Υγείας Αντιπάρου\nLocation: Αντίπαρος\nDistances: 24\, 4k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αντίπαρος
-SUMMARY:9ος Αγώνας Υγείας Αντιπάρου
-UID:da5c0a7d-61fd-40db-bda0-1fe9032ca74b@da5c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270912
-DESCRIPTION:9ος Δρόμος Καλών Νερών\nLocation: Καλά Νερά Μαγνησίας\nDistances: 10k\, 5k\, 500μ.\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Καλά Νερά Μαγνησίας
-SUMMARY:9ος Δρόμος Καλών Νερών
-UID:4e65755d-8311-489b-a2b3-13859c77ecd2@4e65.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270411
-DESCRIPTION:4ο Grevena City Run\nLocation: Γρεβενά\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Γρεβενά
-SUMMARY:4ο Grevena City Run
-UID:eac4757f-1ba4-4287-945a-03117fef258a@eac4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270829
-DESCRIPTION:11ο Πολύγυρος Run\nLocation: Πολύγυρος Χαλκιδικής\nDistances: 14.6k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Πολύγυρος Χαλκιδικής
-SUMMARY:11ο Πολύγυρος Run
-UID:926eedc2-4089-4bc0-8455-0ecae168e346@926e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270320
-DESCRIPTION:3ο Spetses Mountain Run\nLocation: Σπέτσες\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Σπέτσες
-SUMMARY:3ο Spetses Mountain Run
-UID:230e1446-01a4-4f7b-9937-df6923ebe1d0@230e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270523
-DESCRIPTION:Αγώνας Δρόμου Λίμνης Μαραθώνα\nLocation: Μαραθώνας\nDistances: 10k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μαραθώνας
-SUMMARY:Αγώνας Δρόμου Λίμνης Μαραθώνα
-UID:22191a3b-9272-4763-b980-59fc3cc35855@2219.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DESCRIPTION:1ος Ημιμαραθώνιος Υμηττού\nLocation: Μονή του Άγιου Ιωάννη του Κυνηγού\nDistances: Αγία Παρασκευή\, 21k\, 9k\nMore info: https://irunmag.gr/races/road/1os-imimarathonios-ymittou/
-LOCATION:Μονή του Άγιου Ιωάννη του Κυνηγού
-SUMMARY:1ος Ημιμαραθώνιος Υμηττού
-UID:df59e1cd-17c7-4be7-9177-f8f8eab58aa1@df59.org
-URL:https://irunmag.gr/races/road/1os-imimarathonios-ymittou/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270214
-DESCRIPTION:8ο Kerkini Lake Run\nLocation: Λιθότοπος Ηράκλειας Σερρών\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/news/kerkini-lake-run-2027/
-LOCATION:Λιθότοπος Ηράκλειας Σερρών
-SUMMARY:8ο Kerkini Lake Run
-UID:da40098a-f4a4-4ec3-9556-9a20f800cab2@da40.org
-URL:https://irunmag.gr/news/kerkini-lake-run-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DESCRIPTION:5ος Καλλιγώνιος Ημιμαραθώνιος\nLocation: Λευκάδα\nDistances: 21k\, 9k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Λευκάδα
-SUMMARY:5ος Καλλιγώνιος Ημιμαραθώνιος
-UID:b1033807-9d58-49f4-83a3-3e86f041d26b@b103.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270207
-DESCRIPTION:Πανελλήνιο πρωτάθλημα ανωμάλου δρόμου\nLocation: Πηγή Τρικάλων\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Πηγή Τρικάλων
-SUMMARY:Πανελλήνιο πρωτάθλημα ανωμάλου δρόμου
-UID:ff01c16e-7cd3-4901-a8b0-92330e1a1a3a@ff01.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270227
-DESCRIPTION:1ο Athens Backyard Ultra\nLocation: Ολυμπιακό Χωριό\nDistances: κύκλοι σε 6\, 7k\nMore info: https://irunmag.gr/races/ultra/1o-athens-backyard-ultra/
-LOCATION:Ολυμπιακό Χωριό
-SUMMARY:1ο Athens Backyard Ultra
-UID:7f9be696-7aa5-47fd-918d-b55d22923fa0@7f9b.org
-URL:https://irunmag.gr/races/ultra/1o-athens-backyard-ultra/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270418
-DESCRIPTION:2ο Kotylaion Run\nLocation: Κουτσελιό Ιωαννίνων\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Κουτσελιό Ιωαννίνων
-SUMMARY:2ο Kotylaion Run
-UID:65947359-09ae-4e58-bf08-c8510e719b2f@6594.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270620
 DESCRIPTION:1ος Ημιμαραθώνιος Βυτίνα – Ζάτουνα\nLocation: Βυτίνα Αρκαδίας\nDistances: 21k\nMore info: https://irunmag.gr/race-calendar-2027
 LOCATION:Βυτίνα Αρκαδίας
 SUMMARY:1ος Ημιμαραθώνιος Βυτίνα – Ζάτουνα
-UID:083a25b8-b594-4f6a-8d3f-b9b11e4b936b@083a.org
+UID:75a8141b-d5d6-4228-87d7-f7e9927a8f75@75a8.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270124
-DESCRIPTION:3ο Kanalaki Run\nLocation: Καναλάκι Πρέβεζας\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/3o-kanalaki-run/
-LOCATION:Καναλάκι Πρέβεζας
-SUMMARY:3ο Kanalaki Run
-UID:f091f29c-24fb-47a4-9bca-3cbef037bff5@f091.org
-URL:https://irunmag.gr/races/road/3o-kanalaki-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270523
-DESCRIPTION:15ο Skiathos Trail Run «Στα Μονοπάτια του Παπαδιαμάντη»\nLocation: Σκιάθος\nDistances: 24k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Σκιάθος
-SUMMARY:15ο Skiathos Trail Run «Στα Μονοπάτια του Παπαδιαμάντη»
-UID:4bdf87f5-4163-4d75-b17f-b07079bf3a64@4bdf.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:2ο Ermionida Cross Country Running\nLocation: Ερμιονίδα\nDistances: 18k\, 10k\, 5k\, 4k\, 2.6k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ερμιονίδα
-SUMMARY:2ο Ermionida Cross Country Running
-UID:dd80aa4f-f40e-472d-b8d6-17e5621ff556@dd80.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DESCRIPTION:3ο «Ιμια 1996»\nLocation: Κως\nDistances: 21\, 5k\, 5\, 1k\, 1k\nMore info: https://irunmag.gr/races/road/3o-imia-1996/
-LOCATION:Κως
-SUMMARY:3ο «Ιμια 1996»
-UID:04241055-6568-4552-8674-87a44108a6fd@0424.org
-URL:https://irunmag.gr/races/road/3o-imia-1996/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270411
-DESCRIPTION:20ός Μαραθώνιος Μεσσήνης\nLocation: Μεσσήνη\nDistances: 42k\, 10k\, 3k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μεσσήνη
-SUMMARY:20ός Μαραθώνιος Μεσσήνης
-UID:f7c4eb6c-02b0-4cff-a231-c29c61e5dffd@f7c4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:15ος Χορτιάτης Trail Run\nLocation: Χορτιάτης Θεσσαλονίκης\nDistances: 24k\, 10k\nMore info: https://irunmag.gr/races/trail/15os-chortiatis-trail-run/
-LOCATION:Χορτιάτης Θεσσαλονίκης
-SUMMARY:15ος Χορτιάτης Trail Run
-UID:d8949dac-4d39-4f40-90e9-ebb483d810f4@d894.org
-URL:https://irunmag.gr/races/trail/15os-chortiatis-trail-run/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270214
-DESCRIPTION:10ο La Grande Course Αγίας Παρασκευής\nLocation: Αγία Παρασκευή Αττικής\nDistances: 11k\, 4.8k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αγία Παρασκευή Αττικής
-SUMMARY:10ο La Grande Course Αγίας Παρασκευής
-UID:134914f1-c824-466f-b8c7-7cfd258254f3@1349.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270416
-DESCRIPTION:TihioRace\nLocation: Τείχιο Φωκίδας\nDistances: 104k\, 57k\, 30k\, 20k\, 11k\, 10k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Τείχιο Φωκίδας
-SUMMARY:TihioRace
-UID:fa53d618-dc56-49eb-9f7e-84c9071000ad@fa53.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270214
-DESCRIPTION:Ημιμαραθώνιος Αγάπης\nLocation: 13-14/2\nDistances: Μυτιλήνη\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:13-14/2
-SUMMARY:Ημιμαραθώνιος Αγάπης
-UID:1859aa2d-b59b-4d82-8886-8eecba1fa4af@1859.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270516
-DESCRIPTION:7ο City Trail Αγρίνιο\nLocation: Αγρίνιο\nDistances: 16\, 4k\, 6k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αγρίνιο
-SUMMARY:7ο City Trail Αγρίνιο
-UID:70131687-0b9a-43d9-b848-067ca53947a9@7013.org
+DESCRIPTION:16ος Αγώνας «Ιωάννης Καποδίστριας»\nLocation: Αίγινα\nDistances: 21k\, 10k\, 3k\nMore info: https://irunmag.gr/races/road/16os-agonas-dromou-ioannis-kapodistrias-stis-24-ianouariou-2027/
+LOCATION:Αίγινα
+SUMMARY:16ος Αγώνας «Ιωάννης Καποδίστριας»
+UID:7c79f665-e9ac-4ac9-81d9-d800e33bc64d@7c79.org
+URL:https://irunmag.gr/races/road/16os-agonas-dromou-ioannis-kapodistrias-stis-24-ianouariou-2027/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270509
 DESCRIPTION:14ο Paggaio Trail Run\nLocation: Δωμάτια Καβάλας\nDistances: 27k\, 10k\nMore info: https://irunmag.gr/race-calendar-2027
 LOCATION:Δωμάτια Καβάλας
 SUMMARY:14ο Paggaio Trail Run
-UID:ff79cdce-e7f0-416f-ac16-98d4c4ed2b7d@ff79.org
+UID:e9dad9eb-e842-4388-a16f-6c60eec04699@e9da.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:Μαραθών – Τρέχω στον Μαραθώνα\nLocation: Μαραθώνας\nDistances: 6k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μαραθώνας
-SUMMARY:Μαραθών – Τρέχω στον Μαραθώνα
-UID:0e8fe79b-333a-44aa-a7bd-0d1e636389ca@0e8f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270306
-DESCRIPTION:7η Γύρα Μάνης\nLocation: Αρεόπολη Λακωνίας\nDistances: 80\, 5k\nMore info: https://www.lakoniaultrarunning.com/
-LOCATION:Αρεόπολη Λακωνίας
-SUMMARY:7η Γύρα Μάνης
-UID:086f12d9-4041-4752-85c1-a2041690357e@086f.org
-URL:https://www.lakoniaultrarunning.com/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270925
-DESCRIPTION:Αγώνας Δρόμου Λιμνοθάλασσας Αιτωλικού\nLocation: Αιτωλικό\nDistances: 23k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Αιτωλικό
-SUMMARY:Αγώνας Δρόμου Λιμνοθάλασσας Αιτωλικού
-UID:cd90caaf-1bba-4961-be92-5077b3902f39@cd90.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:Περιφερειακοί Αγώνες σε Ανώμαλο Εδαφος\nLocation: Πηγή Τρικάλων / Λουτρά Λαγκαδά / Ερμιόνη\nDistances: 8k\, 6k\, 5k\, 4k\, 3k\, 2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Πηγή Τρικάλων / Λουτρά Λαγκαδά / Ερμιόνη
-SUMMARY:Περιφερειακοί Αγώνες σε Ανώμαλο Εδαφος
-UID:40464a4c-6cd8-427c-b1be-0917565fe5c8@4046.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DESCRIPTION:1ο Kalikantzaros Trail\nLocation: Σέρρες\nDistances: 21k\, 8k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Σέρρες
-SUMMARY:1ο Kalikantzaros Trail
-UID:f0136a50-4557-4fa8-9851-be8fc8265234@f013.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DESCRIPTION:6ο Pravi Trail Run\nLocation: Ελευθερούπολη Καβάλας\nDistances: 21\, 5k\, 12k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Ελευθερούπολη Καβάλας
-SUMMARY:6ο Pravi Trail Run
-UID:40719fed-f52b-411e-9a5b-e2752342d632@4071.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270425
-DESCRIPTION:18ος Διεθνής Ποσειδώνιος Ημιμαραθώνιος\nLocation: Παλαιό Φάληρο\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Παλαιό Φάληρο
-SUMMARY:18ος Διεθνής Ποσειδώνιος Ημιμαραθώνιος
-UID:f82878a3-ca31-49fc-8f7c-48a145a5adff@f828.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270612
-DESCRIPTION:11ο «Το Πέρασμα του Αποστόλου Παύλου»\nLocation: Μεθώνη Πιερίας\nDistances: 10k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Μεθώνη Πιερίας
-SUMMARY:11ο «Το Πέρασμα του Αποστόλου Παύλου»
-UID:e63200a9-5c7b-4230-bb93-f041884fb997@e632.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270321
-DESCRIPTION:18ος Ημιμαραθώνιος Καλαμπάκα-Τρίκαλα «Θανάσης Σταμόπουλος»\nLocation: Τρίκαλα\nDistances: 21k\, 5k\, 2\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/18os-imimarathonios-kalabaka-trikala/
-LOCATION:Τρίκαλα
-SUMMARY:18ος Ημιμαραθώνιος Καλαμπάκα-Τρίκαλα «Θανάσης Σταμόπουλος»
-UID:9ee824a0-8072-48d9-9894-d46ed50d500d@9ee8.org
-URL:https://irunmag.gr/races/road/18os-imimarathonios-kalabaka-trikala/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:Nicosia Marathon\nLocation: Λευκωσία\nDistances: 42k\, 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/travel/nicosia-marathon-2027/
-LOCATION:Λευκωσία
-SUMMARY:Nicosia Marathon
-UID:cdae951a-85f0-4082-898d-28296df12564@cdae.org
-URL:https://irunmag.gr/travel/nicosia-marathon-2027/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270522
-DESCRIPTION:Υψηλάντειος Αγώνας Δρόμου\nLocation: Νέα Τραπεζούντα Πιερίας\nDistances: 10k\, 5\, 3k\, 1\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
-LOCATION:Νέα Τραπεζούντα Πιερίας
-SUMMARY:Υψηλάντειος Αγώνας Δρόμου
-UID:230df6e3-b810-450c-b118-88fdbc7c5db3@230d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270220
-DESCRIPTION:5ο Sparta City Ultra\nLocation: Σπάρτη\nDistances: 24h\, 12h\, 6h\nMore info: https://irunmag.gr/races/ultra/sparta-city-ultra-2027/
-LOCATION:Σπάρτη
-SUMMARY:5ο Sparta City Ultra
-UID:38d45ab0-3d37-4f98-be88-f53cc385670f@38d4.org
-URL:https://irunmag.gr/races/ultra/sparta-city-ultra-2027/
+DTSTART;VALUE=DATE:20271114
+DESCRIPTION:44ος Αυθεντικός Μαραθώνιος\nLocation: 13-14/11\nDistances: Αθήνα\, 42k\, 10k\, 5k\, 1k\nMore info: https://www.athensauthenticmarathon.gr/
+LOCATION:13-14/11
+SUMMARY:44ος Αυθεντικός Μαραθώνιος
+UID:87370b84-822b-4b51-89f2-cc5a01912b3e@8737.org
+URL:https://www.athensauthenticmarathon.gr/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270321
 DESCRIPTION:6ο Coast To Coast Race\nLocation: Ιεράπετρα\nDistances: 21k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/coast-to-coast-race-2027/
 LOCATION:Ιεράπετρα
 SUMMARY:6ο Coast To Coast Race
-UID:35c5bd7c-6821-4c64-b80c-4b2fe330b4c3@35c5.org
+UID:1fc62c20-1408-40d4-926b-14d2bc82bad5@1fc6.org
 URL:https://irunmag.gr/races/road/coast-to-coast-race-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270328
+DESCRIPTION:11ος Μαραθώνιος Ναυπλίου\nLocation: Ναύπλιο\nDistances: 42k\, 21k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/11os-marathonios-nafpliou/
+LOCATION:Ναύπλιο
+SUMMARY:11ος Μαραθώνιος Ναυπλίου
+UID:1263e199-4036-4e84-bb0e-0c3eac6d7156@1263.org
+URL:https://irunmag.gr/races/road/11os-marathonios-nafpliou/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270314
+DESCRIPTION:Serres Circuit Run\nLocation: 12-14/3\nDistances: Σέρρες\, 24h\, 12h\, 6h\, 6k\nMore info: https://serrescircuitrun.gr/
+LOCATION:12-14/3
+SUMMARY:Serres Circuit Run
+UID:cb47169e-470f-46cb-8f1a-a11a6c061559@cb47.org
+URL:https://serrescircuitrun.gr/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270515
+DESCRIPTION:9ος Αγώνας Υγείας Αντιπάρου\nLocation: Αντίπαρος\nDistances: 24\, 4k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αντίπαρος
+SUMMARY:9ος Αγώνας Υγείας Αντιπάρου
+UID:a728c683-41db-4aaa-b5c7-f5a94a252e6c@a728.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270522
+DESCRIPTION:Υψηλάντειος Αγώνας Δρόμου\nLocation: Νέα Τραπεζούντα Πιερίας\nDistances: 10k\, 5\, 3k\, 1\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Νέα Τραπεζούντα Πιερίας
+SUMMARY:Υψηλάντειος Αγώνας Δρόμου
+UID:b69b0261-4df5-4756-ba6b-604ae508d3f8@b69b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270416
+DESCRIPTION:TihioRace\nLocation: Τείχιο Φωκίδας\nDistances: 104k\, 57k\, 30k\, 20k\, 11k\, 10k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Τείχιο Φωκίδας
+SUMMARY:TihioRace
+UID:c5e943a4-3466-4b1d-85bf-f23245a3cbe9@c5e9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270905
+DESCRIPTION:Δρόμος Μάχη Μαραθώνα\nLocation: Μαραθώνας\nDistances: 30k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μαραθώνας
+SUMMARY:Δρόμος Μάχη Μαραθώνα
+UID:f036b412-5fac-4ec2-aff0-cae9dda7ab2d@f036.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270418
+DESCRIPTION:2ο Kotylaion Run\nLocation: Κουτσελιό Ιωαννίνων\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Κουτσελιό Ιωαννίνων
+SUMMARY:2ο Kotylaion Run
+UID:7b0bbf92-c8bc-4d12-9828-eff577795895@7b0b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270411
+DESCRIPTION:4ο Grevena City Run\nLocation: Γρεβενά\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Γρεβενά
+SUMMARY:4ο Grevena City Run
+UID:c2ffee84-a023-4601-b383-d1d1f5864edb@c2ff.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270328
+DESCRIPTION:6ο Pravi Trail Run\nLocation: Ελευθερούπολη Καβάλας\nDistances: 21\, 5k\, 12k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ελευθερούπολη Καβάλας
+SUMMARY:6ο Pravi Trail Run
+UID:0e093995-fec8-403f-bed1-85f257d413f3@0e09.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270718
+DESCRIPTION:16ο Zagori Mountain Running\nLocation: Τσεπέλοβο Ιωαννίνων\nDistances: 60k\, 33k\, 21k\, 10k\, 5k\, 1k\nMore info: https://www.zagorirace.gr/
+LOCATION:Τσεπέλοβο Ιωαννίνων
+SUMMARY:16ο Zagori Mountain Running
+UID:88409a8f-aff7-4375-af45-32c1ed3847e3@8840.org
+URL:https://www.zagorirace.gr/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270619
+DESCRIPTION:2ο Volos Full Moon Run\nLocation: Βόλος\nDistances: 5k\, 500μ.\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Βόλος
+SUMMARY:2ο Volos Full Moon Run
+UID:8e19e9d7-1937-48cd-90d7-0857f14bca7a@8e19.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:19ος Μαραθώνιος Λεμεσού\nLocation: Λεμεσός\nDistances: 42k\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/travel/limassol-marathon/
+LOCATION:Λεμεσός
+SUMMARY:19ος Μαραθώνιος Λεμεσού
+UID:fcc17c49-cd5f-4046-99e8-59e7ce4f58e4@fcc1.org
+URL:https://irunmag.gr/travel/limassol-marathon/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DESCRIPTION:8ος Βυζαντινός Αγώνας\nLocation: Μέγαρα\nDistances: 50k\nMore info: https://irunmag.gr/races/ultra/8os-vyzantinos/
+LOCATION:Μέγαρα
+SUMMARY:8ος Βυζαντινός Αγώνας
+UID:441694fd-dd67-48a5-96e9-d9a6884cc948@4416.org
+URL:https://irunmag.gr/races/ultra/8os-vyzantinos/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270822
+DESCRIPTION:15ος Ημιμαραθώνιος Χίου\nLocation: Χίος\nDistances: 21k\, 10k\, 5k\, 1\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Χίος
+SUMMARY:15ος Ημιμαραθώνιος Χίου
+UID:8a910e5d-d7f9-4763-9e2f-8d5313ea5a19@8a91.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270703
+DESCRIPTION:14ο Κρόνιο Πέρασμα\nLocation: Αγιος Πέτρος Κυνουρίας\nDistances: 68k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αγιος Πέτρος Κυνουρίας
+SUMMARY:14ο Κρόνιο Πέρασμα
+UID:7681d235-0f91-466e-b6af-4a310c3e8a46@7681.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DESCRIPTION:3ο Kanalaki Run\nLocation: Καναλάκι Πρέβεζας\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/3o-kanalaki-run/
+LOCATION:Καναλάκι Πρέβεζας
+SUMMARY:3ο Kanalaki Run
+UID:3fc4d17f-03a3-45a2-946e-6b09a14ba6c0@3fc4.org
+URL:https://irunmag.gr/races/road/3o-kanalaki-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:1ο Kalikantzaros Trail\nLocation: Σέρρες\nDistances: 21k\, 8k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Σέρρες
+SUMMARY:1ο Kalikantzaros Trail
+UID:041a3b4f-acad-4e8b-84c0-66765f184827@041a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270508
+DESCRIPTION:ROC 50 Miles\nLocation: Δασικό Χωριό Ερυμάνθου\nDistances: Ξάνθη\, 89\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Δασικό Χωριό Ερυμάνθου
+SUMMARY:ROC 50 Miles
+UID:6dac19ba-9177-4cce-8705-3bac3f50291e@6dac.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:3ο Helicon Mountain Race by Salomon\nLocation: 3-4/4\nDistances: 38k\, 26k\, 14k\, 5.6k\, 2k\nMore info: https://irunmag.gr/races/trail/3o-helicon-mountain-race/
+LOCATION:3-4/4
+SUMMARY:3ο Helicon Mountain Race by Salomon
+UID:d527d794-fafb-4bdf-bcdb-b345a82d3caa@d527.org
+URL:https://irunmag.gr/races/trail/3o-helicon-mountain-race/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270523
+DESCRIPTION:Αγώνας Δρόμου Λίμνης Μαραθώνα\nLocation: Μαραθώνας\nDistances: 10k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μαραθώνας
+SUMMARY:Αγώνας Δρόμου Λίμνης Μαραθώνα
+UID:ae812a70-c8cd-4b32-938e-0a8e705353cf@ae81.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270214
+DESCRIPTION:25ος Δρόμος Αργολικού Κόλπου\nLocation: Ναύπλιο\nDistances: 15\, 3k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ναύπλιο
+SUMMARY:25ος Δρόμος Αργολικού Κόλπου
+UID:96053baf-51bc-4950-b046-4e1ef6f837bc@9605.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270221
+DESCRIPTION:10ο Γεντίκι Trail\nLocation: Γεντίκι Λάρισας\nDistances: 21k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Γεντίκι Λάρισας
+SUMMARY:10ο Γεντίκι Trail
+UID:36affc24-18f5-4d78-81b8-638bd1d3b34c@36af.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270307
 DESCRIPTION:15ος Ημιμαραθώνιος Αθήνας\nLocation: Αθήνα\nDistances: 21k\, 5k\nMore info: https://www.athinahalfmarathon.gr/
 LOCATION:Αθήνα
 SUMMARY:15ος Ημιμαραθώνιος Αθήνας
-UID:1ac6c5c3-4989-4f0f-bc5c-6ab3e25d998a@1ac6.org
+UID:62c4ba55-5e92-4a05-8b46-eb6ee0b06034@62c4.org
 URL:https://www.athinahalfmarathon.gr/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270418
+DESCRIPTION:10ος Αγώνας Πεδίου Αρεως «Στις Γειτονιές της Αθήνας»\nLocation: Αθήνα\nDistances: 10k\, 5k\, 1\, 3k\nMore info: https://irunmag.gr/races/road/10os-agonas-pediou-areos/
+LOCATION:Αθήνα
+SUMMARY:10ος Αγώνας Πεδίου Αρεως «Στις Γειτονιές της Αθήνας»
+UID:afddfaa0-9e55-491f-962c-181cf88b0bc5@afdd.org
+URL:https://irunmag.gr/races/road/10os-agonas-pediou-areos/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270609
+DESCRIPTION:4 Ultra Summits TihioRace\nLocation: Τείχιο Φωκίδας\nDistances: 320k\nMore info: https://irunmag.gr/races/ultra/4ultra-summits-tihiorace/
+LOCATION:Τείχιο Φωκίδας
+SUMMARY:4 Ultra Summits TihioRace
+UID:190751c2-5d04-412a-b5ab-f58143062c94@1907.org
+URL:https://irunmag.gr/races/ultra/4ultra-summits-tihiorace/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271003
+DESCRIPTION:9ος Ηράκλειος Αθλος\nLocation: Ερύμανθος\nDistances: οικισμός Μίχα-Τσαπουρνιά Αχαΐας\, 21k\, 9k\, 5k\, 2k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ερύμανθος
+SUMMARY:9ος Ηράκλειος Αθλος
+UID:807263bc-0683-4c76-a40a-03aa7a6b23ed@8072.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270925
+DESCRIPTION:45ο Σπάρταθλον\nLocation: 25-26/9\nDistances: Αθήνα – Σπάρτη\, 246k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:25-26/9
+SUMMARY:45ο Σπάρταθλον
+UID:eb06a0ad-9577-4aa1-bd24-01c7eebfcdaf@eb06.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270306
+DESCRIPTION:7η Γύρα Μάνης\nLocation: Αρεόπολη Λακωνίας\nDistances: 80\, 5k\nMore info: https://www.lakoniaultrarunning.com/
+LOCATION:Αρεόπολη Λακωνίας
+SUMMARY:7η Γύρα Μάνης
+UID:95a30043-dde8-408b-8341-d7502b3406d4@95a3.org
+URL:https://www.lakoniaultrarunning.com/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DESCRIPTION:2οι Ορεινοί Αγώνες Θρυπτής Λασιθίου\nLocation: Θρυπτή Λασιθίου\nDistances: 17.2k\, 5k\, 800μ.\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Θρυπτή Λασιθίου
+SUMMARY:2οι Ορεινοί Αγώνες Θρυπτής Λασιθίου
+UID:662b29a2-435b-44f4-9310-0e24b5df3abe@662b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271024
+DESCRIPTION:8ος Δρόμος της Νίκης\nLocation: Καλπάκι Ιωαννίνων\nDistances: 21k\, 9k\, 4.2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Καλπάκι Ιωαννίνων
+SUMMARY:8ος Δρόμος της Νίκης
+UID:97a50b60-51d8-468c-a1cc-a27ed0cffe7f@97a5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270509
+DESCRIPTION:16ος Ιπποκράτειος Δρόμος\nLocation: Λάρισα\nDistances: 10k\, 3k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Λάρισα
+SUMMARY:16ος Ιπποκράτειος Δρόμος
+UID:a63e5ddb-83b5-4b13-98e5-35e7c2ecde5c@a63e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:27ος Δρόμος Βουνού Υμηττού\nLocation: Παπάγου\nDistances: 21k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Παπάγου
+SUMMARY:27ος Δρόμος Βουνού Υμηττού
+UID:15640d22-4d19-4cd6-8eea-2a6fe979af16@1564.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:3ος Αγώνας Μηδενικών Διακρίσεων\nLocation: Ολυμπιακό Στάδιο\nDistances: 5k\, 1k\, 1k ΑμεΑ\nMore info: https://irunmag.gr/news/3o-zero-discrimination-run/
+LOCATION:Ολυμπιακό Στάδιο
+SUMMARY:3ος Αγώνας Μηδενικών Διακρίσεων
+UID:19642faf-5968-4cc8-909b-2862dd95fce5@1964.org
+URL:https://irunmag.gr/news/3o-zero-discrimination-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:6ο Koumaria Trail Series\nLocation: Πετρωτό Πατρών\nDistances: 75k\, 40\, 5k\, 22k\, 12k\, 4k\, 1k\nMore info: https://irunmag.gr/races/trail/6o-koumaria-trail-series/
+LOCATION:Πετρωτό Πατρών
+SUMMARY:6ο Koumaria Trail Series
+UID:23939d34-5a93-4804-827b-20074c25b7a9@2393.org
+URL:https://irunmag.gr/races/trail/6o-koumaria-trail-series/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270214
+DESCRIPTION:Ημιμαραθώνιος Αγάπης\nLocation: 13-14/2\nDistances: Μυτιλήνη\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:13-14/2
+SUMMARY:Ημιμαραθώνιος Αγάπης
+UID:ee99ac2e-2264-4aeb-817e-6f28442d3da1@ee99.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270307
+DESCRIPTION:13ο Kavala Trail Run\nLocation: Καβάλα\nDistances: 27k\, 13k\, 5\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Καβάλα
+SUMMARY:13ο Kavala Trail Run
+UID:989cc48c-cb97-44ce-8d5a-ba49690b434d@989c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270530
+DESCRIPTION:15ο Ursa Trail\nLocation: Μέτσοβο\nDistances: 28-30/5\, 40k\, 21k\, 11k\, 4\, 6k\nMore info: https://www.ursatrail.gr/
+LOCATION:Μέτσοβο
+SUMMARY:15ο Ursa Trail
+UID:e06f8dba-20e6-4606-b6e1-5eec340dee61@e06f.org
+URL:https://www.ursatrail.gr/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270103
+DESCRIPTION:13ος Ημιμαραθώνιος Ευρώτα\nLocation: Περιστέρι Λακωνίας\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/imimarathonios-evrota/
+LOCATION:Περιστέρι Λακωνίας
+SUMMARY:13ος Ημιμαραθώνιος Ευρώτα
+UID:2efd820a-157f-4d65-a814-a3c92e71ce23@2efd.org
+URL:https://irunmag.gr/races/road/imimarathonios-evrota/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:4ος Αγώνας Δρόμου «Συν-Εκκίνηση»\nLocation: Ανω Λιόσια\nDistances: 10k\, 5k\, 2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ανω Λιόσια
+SUMMARY:4ος Αγώνας Δρόμου «Συν-Εκκίνηση»
+UID:54b06e2b-633d-40d4-98cf-c9f3bae2c44e@54b0.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270411
+DESCRIPTION:20ός Μαραθώνιος Μεσσήνης\nLocation: Μεσσήνη\nDistances: 42k\, 10k\, 3k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μεσσήνη
+SUMMARY:20ός Μαραθώνιος Μεσσήνης
+UID:64661bff-71a5-4d34-b462-afab03578a23@6466.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:2ος Ημιμαραθώνιος Γυθείου «Δημήτρης Θεοδωρακάκος»\nLocation: Γύθειο\nDistances: 21k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/2os-imimarathonios-gytheiou/
+LOCATION:Γύθειο
+SUMMARY:2ος Ημιμαραθώνιος Γυθείου «Δημήτρης Θεοδωρακάκος»
+UID:da14a4ab-1513-472c-b9e9-94dc65787e94@da14.org
+URL:https://irunmag.gr/races/road/2os-imimarathonios-gytheiou/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:11ος Αραφήνειος Δρόμος\nLocation: Ραφήνα\nDistances: 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/11os-arafineios-dromos/
+LOCATION:Ραφήνα
+SUMMARY:11ος Αραφήνειος Δρόμος
+UID:65a98411-ecf2-4de0-8eac-61330c647f37@65a9.org
+URL:https://irunmag.gr/races/road/11os-arafineios-dromos/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:21ος Μαραθώνιος «Μέγας Αλέξανδρος»\nLocation: Θεσσαλονίκη\nDistances: 42k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/21os-marathonios-megas-alexandros/
+LOCATION:Θεσσαλονίκη
+SUMMARY:21ος Μαραθώνιος «Μέγας Αλέξανδρος»
+UID:c7c8f718-cf96-4985-ab5c-6e66068e1393@c7c8.org
+URL:https://irunmag.gr/races/road/21os-marathonios-megas-alexandros/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270328
+DESCRIPTION:5ος Καλλιγώνιος Ημιμαραθώνιος\nLocation: Λευκάδα\nDistances: 21k\, 9k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Λευκάδα
+SUMMARY:5ος Καλλιγώνιος Ημιμαραθώνιος
+UID:0fd1e647-f752-424f-a959-f3b009b61d6f@0fd1.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270227
+DESCRIPTION:1ο Athens Backyard Ultra\nLocation: Ολυμπιακό Χωριό\nDistances: κύκλοι σε 6\, 7k\nMore info: https://irunmag.gr/races/ultra/1o-athens-backyard-ultra/
+LOCATION:Ολυμπιακό Χωριό
+SUMMARY:1ο Athens Backyard Ultra
+UID:4703c2ed-d8a8-4096-af05-ab8646eca5e0@4703.org
+URL:https://irunmag.gr/races/ultra/1o-athens-backyard-ultra/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270328
+DESCRIPTION:11ος Ημιμαραθώνιος Βόλου\nLocation: Βόλος\nDistances: 21k\, 10k\, 5k\, 1\, 6k\, 500μ.\nMore info: https://irunmag.gr/races/road/11os-imimarathonios-volou/
+LOCATION:Βόλος
+SUMMARY:11ος Ημιμαραθώνιος Βόλου
+UID:0d7df7de-9f5e-4b8e-a589-7264fc1c8377@0d7d.org
+URL:https://irunmag.gr/races/road/11os-imimarathonios-volou/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270509
+DESCRIPTION:Corfu Mountain Trail\nLocation: Κέρκυρα\nDistances: 103k\, 44k\, 24k\, 12k\nMore info: https://corfumountaintrail.com/el/archiki/
+LOCATION:Κέρκυρα
+SUMMARY:Corfu Mountain Trail
+UID:5e468768-43c1-4898-bae7-da8cccbb7ddb@5e46.org
+URL:https://corfumountaintrail.com/el/archiki/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:8ο Arkoudilas Trail – Bouris Challenge\nLocation: Κάβος Λευκίμμης\nDistances: Κέρκυρα\, 21k\, 10k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Κάβος Λευκίμμης
+SUMMARY:8ο Arkoudilas Trail – Bouris Challenge
+UID:d543f3ea-cfb4-4851-95d4-43c650868aff@d543.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271003
+DESCRIPTION:Ημιμαραθώνιος Κρήτης\nLocation: Αρκαλοχώρι Ηρακλείου\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://www.cretehalfmarathon.com/
+LOCATION:Αρκαλοχώρι Ηρακλείου
+SUMMARY:Ημιμαραθώνιος Κρήτης
+UID:cc49de12-43d0-4809-a0e5-be9c0af2062f@cc49.org
+URL:https://www.cretehalfmarathon.com/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:2ο All Terrain Ultra Race Ioannina\nLocation: Ιωάννινα\nDistances: 12h\, 6h\, 3h\, 10k\, 5k\, 1k\, 400μ.\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ιωάννινα
+SUMMARY:2ο All Terrain Ultra Race Ioannina
+UID:1b383b58-06d6-456a-a7cd-dfc627309644@1b38.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:Tsaritsani Trails\nLocation: Τσαριτσάνη Θεσσαλίας\nDistances: 32k\, 17k\, 9k\, 1k\nMore info: https://irunmag.gr/news/tsaritsani-trails-2027/
+LOCATION:Τσαριτσάνη Θεσσαλίας
+SUMMARY:Tsaritsani Trails
+UID:e30f2689-1418-41db-93da-727d1c465604@e30f.org
+URL:https://irunmag.gr/news/tsaritsani-trails-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270612
+DESCRIPTION:11ο «Το Πέρασμα του Αποστόλου Παύλου»\nLocation: Μεθώνη Πιερίας\nDistances: 10k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μεθώνη Πιερίας
+SUMMARY:11ο «Το Πέρασμα του Αποστόλου Παύλου»
+UID:f8f73a6e-cc8a-43e4-b03f-09157873efad@f8f7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270214
+DESCRIPTION:8ο Kerkini Lake Run\nLocation: Λιθότοπος Ηράκλειας Σερρών\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/news/kerkini-lake-run-2027/
+LOCATION:Λιθότοπος Ηράκλειας Σερρών
+SUMMARY:8ο Kerkini Lake Run
+UID:67c8e196-2499-4587-9106-7170bf529ba7@67c8.org
+URL:https://irunmag.gr/news/kerkini-lake-run-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270918
+DESCRIPTION:2ος Ημιμαραθώνιος «Νικηταράς»\nLocation: Τρίπολη\nDistances: 21k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Τρίπολη
+SUMMARY:2ος Ημιμαραθώνιος «Νικηταράς»
+UID:978d2842-2e24-4a09-bb49-3f0d480584de@978d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270425
+DESCRIPTION:11ο Sougliani Trail\nLocation: Θεσσαλονίκη\nDistances: 50k\, 25k\, 13k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Θεσσαλονίκη
+SUMMARY:11ο Sougliani Trail
+UID:1fabf99d-8617-4c1f-bc03-6ed5f51b69f8@1fab.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:Περιφερειακοί Αγώνες σε Ανώμαλο Εδαφος\nLocation: Πηγή Τρικάλων / Λουτρά Λαγκαδά / Ερμιόνη\nDistances: 8k\, 6k\, 5k\, 4k\, 3k\, 2k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Πηγή Τρικάλων / Λουτρά Λαγκαδά / Ερμιόνη
+SUMMARY:Περιφερειακοί Αγώνες σε Ανώμαλο Εδαφος
+UID:79b30c30-44bd-408e-a0a5-088ee671650a@79b3.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270520
+DESCRIPTION:1ος Δρόμος Ελευθερίας\nLocation: Μεσολόγγι-Ναύπλιο\nDistances: 440k\, 80k\, 20k\, 8k\, 1k\nMore info: https://irunmag.gr/news/1os-dromos-eleftherias-2027/
+LOCATION:Μεσολόγγι-Ναύπλιο
+SUMMARY:1ος Δρόμος Ελευθερίας
+UID:9fa0e354-fe81-4ef0-bafa-7e672b872f09@9fa0.org
+URL:https://irunmag.gr/news/1os-dromos-eleftherias-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270321
+DESCRIPTION:4ος Παράκτιος Ημιμαραθώνιος Θερμαϊκού «Αντώνης Ματζάρης»\nLocation: Νέοι Επιβάτες Θεσσαλονίκης\nDistances: 21k\, 10k\, 5k\, 1\, 6k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Νέοι Επιβάτες Θεσσαλονίκης
+SUMMARY:4ος Παράκτιος Ημιμαραθώνιος Θερμαϊκού «Αντώνης Ματζάρης»
+UID:59174235-316a-4bb4-8a32-ce2405a2be3c@5917.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270404
+DESCRIPTION:2ος Μαραθώνιος Ηπείρου «Βασιλιάς Πύρρος»\nLocation: Αρτα\nDistances: 42k\, 10k\, 5k\nMore info: https://epirusmarathon.gr/stis-4-apriliou-2027-o-2os-marathonios-ipeirou-vasilias-pyrros/
+LOCATION:Αρτα
+SUMMARY:2ος Μαραθώνιος Ηπείρου «Βασιλιάς Πύρρος»
+UID:63512eda-7d0c-4555-b139-623731aebdd4@6351.org
+URL:https://epirusmarathon.gr/stis-4-apriliou-2027-o-2os-marathonios-ipeirou-vasilias-pyrros/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270411
+DESCRIPTION:5ος Ημιμαραθώνιος Πάτρας\nLocation: Πάτρα\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/5os-imimarathonios-patras/
+LOCATION:Πάτρα
+SUMMARY:5ος Ημιμαραθώνιος Πάτρας
+UID:4fa081db-e19f-4da8-a024-f3530c402a82@4fa0.org
+URL:https://irunmag.gr/races/road/5os-imimarathonios-patras/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270605
+DESCRIPTION:12ο Tinos Running Experience\nLocation: Τήνος\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/12th-tinos-running-experience/
+LOCATION:Τήνος
+SUMMARY:12ο Tinos Running Experience
+UID:ff852821-aa5f-4731-a53b-b96a135c1f67@ff85.org
+URL:https://irunmag.gr/races/road/12th-tinos-running-experience/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270418
+DESCRIPTION:12ος Μαραθώνιος Ρόδου\nLocation: Ρόδος\nDistances: 42k\, 21k\, 10k\, 5k\, 600μ.\nMore info: https://irunmag.gr/races/road/12os-marathonios-rodou/
+LOCATION:Ρόδος
+SUMMARY:12ος Μαραθώνιος Ρόδου
+UID:eb434ef8-fd55-47ac-8caf-e63609075193@eb43.org
+URL:https://irunmag.gr/races/road/12os-marathonios-rodou/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:Μαραθών – Τρέχω στον Μαραθώνα\nLocation: Μαραθώνας\nDistances: 6k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μαραθώνας
+SUMMARY:Μαραθών – Τρέχω στον Μαραθώνα
+UID:ae48004e-89e7-490a-abd2-46c919eccece@ae48.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270417
+DESCRIPTION:7ο Moschopodi Trail Festival\nLocation: 17-18/4\nDistances: Θήβα\, 25k\, 11k – Πεζοπορία 8k – Παιδικός 1k – Mountain bike 30km\, 15k\, kids 1\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:17-18/4
+SUMMARY:7ο Moschopodi Trail Festival
+UID:deda4925-7f1b-4218-95f6-9a368f4e45d9@deda.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:2ο Ermionida Cross Country Running\nLocation: Ερμιονίδα\nDistances: 18k\, 10k\, 5k\, 4k\, 2.6k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Ερμιονίδα
+SUMMARY:2ο Ermionida Cross Country Running
+UID:f5fe4128-ce4f-4aa1-8731-9ff5408914ca@f5fe.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:15ος Χορτιάτης Trail Run\nLocation: Χορτιάτης Θεσσαλονίκης\nDistances: 24k\, 10k\nMore info: https://irunmag.gr/races/trail/15os-chortiatis-trail-run/
+LOCATION:Χορτιάτης Θεσσαλονίκης
+SUMMARY:15ος Χορτιάτης Trail Run
+UID:ba78e79e-6cba-4791-b9b4-82c95616ae3f@ba78.org
+URL:https://irunmag.gr/races/trail/15os-chortiatis-trail-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DESCRIPTION:5ο Sparta City Ultra\nLocation: Σπάρτη\nDistances: 24h\, 12h\, 6h\nMore info: https://irunmag.gr/races/ultra/sparta-city-ultra-2027/
+LOCATION:Σπάρτη
+SUMMARY:5ο Sparta City Ultra
+UID:8467aa3c-f962-4ead-8f54-5b09b3df8137@8467.org
+URL:https://irunmag.gr/races/ultra/sparta-city-ultra-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270321
+DESCRIPTION:18ος Ημιμαραθώνιος Καλαμπάκα-Τρίκαλα «Θανάσης Σταμόπουλος»\nLocation: Τρίκαλα\nDistances: 21k\, 5k\, 2\, 5k\, 1k\nMore info: https://irunmag.gr/races/road/18os-imimarathonios-kalabaka-trikala/
+LOCATION:Τρίκαλα
+SUMMARY:18ος Ημιμαραθώνιος Καλαμπάκα-Τρίκαλα «Θανάσης Σταμόπουλος»
+UID:97345ea4-eba5-4f07-8438-6eb3e6118bad@9734.org
+URL:https://irunmag.gr/races/road/18os-imimarathonios-kalabaka-trikala/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DESCRIPTION:5ο Cretan Backyard Ultra\nLocation: Βορίτσι Ηρακλείου\nDistances: 6\, 7k ανά ώρα\nMore info: https://irunmag.gr/races/ultra/5o-cretan-backyard-ultra/
+LOCATION:Βορίτσι Ηρακλείου
+SUMMARY:5ο Cretan Backyard Ultra
+UID:648927d4-b88b-46fe-a699-57a49e581c9f@6489.org
+URL:https://irunmag.gr/races/ultra/5o-cretan-backyard-ultra/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:Πανελλήνιο πρωτάθλημα ανωμάλου δρόμου\nLocation: Πηγή Τρικάλων\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Πηγή Τρικάλων
+SUMMARY:Πανελλήνιο πρωτάθλημα ανωμάλου δρόμου
+UID:3b8465df-8d42-4000-877d-22363d1ab1ff@3b84.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271008
 DESCRIPTION:Spetses Mini Marathon\nLocation: 8-10/10\nDistances: Σπέτσες\, 25k\, 10k\, 5k\, 1k / Κολύμβηση 1\, 5k\, 3k open water\nMore info: https://irunmag.gr/race-calendar-2027
 LOCATION:8-10/10
 SUMMARY:Spetses Mini Marathon
-UID:e85c9b8e-b4b0-4137-8b7e-810f29e1471e@e85c.org
+UID:b4678db6-7d66-4200-b885-f7959a6bd8f9@b467.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270516
+DESCRIPTION:4ο Παλλήνιος Δρόμος\nLocation: Παλλήνη\nDistances: 10k\, 5k\, 1k\nMore info: https://raceid.com/el/races/15545/about
+LOCATION:Παλλήνη
+SUMMARY:4ο Παλλήνιος Δρόμος
+UID:bf331960-1939-4922-b1a1-6f6c70c35407@bf33.org
+URL:https://raceid.com/el/races/15545/about
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270925
+DESCRIPTION:EXIT HERO 25-26 ’27 MVP TV\nLocation: Αγιοι Απόστολοι Καλάμου – Μαυροβούνι Βαρνάβα\nDistances: 5K\, 10K\, 16K\, 23K\, 32K\, 42K\, 53K\nMore info: https://irunmag.gr/races/trail/exit-hero-25-26-27-mvp-tv/
+LOCATION:Αγιοι Απόστολοι Καλάμου – Μαυροβούνι Βαρνάβα
+SUMMARY:EXIT HERO 25-26 ’27 MVP TV
+UID:dd001c39-5d48-40d1-9a13-918630bac3f2@dd00.org
+URL:https://irunmag.gr/races/trail/exit-hero-25-26-27-mvp-tv/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:Ρέτζακας Trail Run\nLocation: Πλοκαμιανά Ιναχωρίου Χανίων\nDistances: 24\, 5k\, 6\, 8k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Πλοκαμιανά Ιναχωρίου Χανίων
+SUMMARY:Ρέτζακας Trail Run
+UID:af98d32b-b32b-4725-be10-f0c39a5e4d85@af98.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270919
+DESCRIPTION:2ος Διεθνής Διπλός Μαραθώνιος Δρόμος «Γιάννης Κούρος»\nLocation: Τρίπολη\nDistances: 84k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Τρίπολη
+SUMMARY:2ος Διεθνής Διπλός Μαραθώνιος Δρόμος «Γιάννης Κούρος»
+UID:c18859f4-a582-4502-b6c3-4761678863f4@c188.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270925
+DESCRIPTION:Αγώνας Δρόμου Λιμνοθάλασσας Αιτωλικού\nLocation: Αιτωλικό\nDistances: 23k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αιτωλικό
+SUMMARY:Αγώνας Δρόμου Λιμνοθάλασσας Αιτωλικού
+UID:cd64b6e1-627f-4f82-822b-41cef8783c87@cd64.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270515
+DESCRIPTION:5ο Lake Plastiras Trail\nLocation: 15-16/5\nDistances: Λίμνη Πλαστήρα\, Καρδίτσα\, 42k\, 23k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:15-16/5
+SUMMARY:5ο Lake Plastiras Trail
+UID:e5d441d2-cc90-4520-b92e-c64e1efe9d71@e5d4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:Malles Nature Run\nLocation: Μάλλες Ιεράπετρας\nDistances: 10k\, 5k\, 750μ.\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μάλλες Ιεράπετρας
+SUMMARY:Malles Nature Run
+UID:c5c86f38-4ed2-4f1b-993d-790038af6d59@c5c8.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:29ος Cyprus Marathon\nLocation: Πάφος\nDistances: 42k\, 21k\, 10k\, 5k\nMore info: https://www.logicomcyprusmarathon.com/
+LOCATION:Πάφος
+SUMMARY:29ος Cyprus Marathon
+UID:3d35e581-6161-425f-bdd3-f3c990977e76@3d35.org
+URL:https://www.logicomcyprusmarathon.com/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:SNF First Run\nLocation: Καλλιθέα\nDistances: 3k\nMore info: https://irunmag.gr/races/road/snf-first-run-2027/
+LOCATION:Καλλιθέα
+SUMMARY:SNF First Run
+UID:d466aee5-32ab-4f7f-8173-536ed43adc56@d466.org
+URL:https://irunmag.gr/races/road/snf-first-run-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:3ο «Ιμια 1996»\nLocation: Κως\nDistances: 21\, 5k\, 5\, 1k\, 1k\nMore info: https://irunmag.gr/races/road/3o-imia-1996/
+LOCATION:Κως
+SUMMARY:3ο «Ιμια 1996»
+UID:775ddf33-2af4-4fd7-943c-0bf92c1ef2b4@775d.org
+URL:https://irunmag.gr/races/road/3o-imia-1996/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270411
+DESCRIPTION:11ος Μαραθώνιος Κρήτης\nLocation: Χανιά\nDistances: 42k\, 10k\, 5k\, 2\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Χανιά
+SUMMARY:11ος Μαραθώνιος Κρήτης
+UID:72d79a69-c993-47b1-b5ec-83572552a360@72d7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DESCRIPTION:Nicosia Marathon\nLocation: Λευκωσία\nDistances: 42k\, 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/travel/nicosia-marathon-2027/
+LOCATION:Λευκωσία
+SUMMARY:Nicosia Marathon
+UID:366280ae-4c60-4837-968e-b8e43aaf5545@3662.org
+URL:https://irunmag.gr/travel/nicosia-marathon-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270829
+DESCRIPTION:11ο Πολύγυρος Run\nLocation: Πολύγυρος Χαλκιδικής\nDistances: 14.6k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Πολύγυρος Χαλκιδικής
+SUMMARY:11ο Πολύγυρος Run
+UID:b247d811-a247-4bc3-a2bf-29df2da2403a@b247.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270516
+DESCRIPTION:5ο Axios Running Festival\nLocation: Γέφυρα Θεσσαλονίκης\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Γέφυρα Θεσσαλονίκης
+SUMMARY:5ο Axios Running Festival
+UID:940e82e9-517b-4f74-96e7-95aac47abbeb@940e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270828
+DESCRIPTION:MAMALI BLACK YARD ULTRA\nLocation: Μάμαλη Βερδικούσιας\nDistances: 6\, 7k ανά ώρα\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Μάμαλη Βερδικούσιας
+SUMMARY:MAMALI BLACK YARD ULTRA
+UID:d54d4b84-e322-4d4d-87ad-3177e632ae79@d54d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:28ος Αγώνας Αλσους Δαφνίου\nLocation: Δαφνί\nDistances: 10k\nMore info: https://irunmag.gr/races/road/27os-agonas-alsos-dafniou-10-ianouariou-2027/
+LOCATION:Δαφνί
+SUMMARY:28ος Αγώνας Αλσους Δαφνίου
+UID:8fa269d6-8889-48d9-9925-6ba921685bd4@8fa2.org
+URL:https://irunmag.gr/races/road/27os-agonas-alsos-dafniou-10-ianouariou-2027/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270425
+DESCRIPTION:18ος Διεθνής Ποσειδώνιος Ημιμαραθώνιος\nLocation: Παλαιό Φάληρο\nDistances: 21k\, 10k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Παλαιό Φάληρο
+SUMMARY:18ος Διεθνής Ποσειδώνιος Ημιμαραθώνιος
+UID:db850e90-d721-41d4-b947-105dbc9dde35@db85.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270912
+DESCRIPTION:9ος Δρόμος Καλών Νερών\nLocation: Καλά Νερά Μαγνησίας\nDistances: 10k\, 5k\, 500μ.\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Καλά Νερά Μαγνησίας
+SUMMARY:9ος Δρόμος Καλών Νερών
+UID:6a179e43-9309-4230-b11f-605629ffaca9@6a17.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270307
+DESCRIPTION:11ο Chios Women Run\nLocation: Χίος\nDistances: 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Χίος
+SUMMARY:11ο Chios Women Run
+UID:f47c1c49-6337-4f0b-b1c2-36245a3d77e2@f47c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270509
+DESCRIPTION:3o Sithonia Trail Run\nLocation: Νέος Μαρμαράς Χαλκιδικής\nDistances: 23k\, 11\, 5k\, 800μ.\nMore info: https://irunmag.gr/races/trail/3rd-sithonia-trail-run/
+LOCATION:Νέος Μαρμαράς Χαλκιδικής
+SUMMARY:3o Sithonia Trail Run
+UID:27b58084-c3b9-4df4-b143-cb6acca333a8@27b5.org
+URL:https://irunmag.gr/races/trail/3rd-sithonia-trail-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270207
+DESCRIPTION:The Mudland\nLocation: Λιβαδερό Δράμας\nDistances: 18k\nMore info: https://irunmag.gr/races/trail/the-mudland/
+LOCATION:Λιβαδερό Δράμας
+SUMMARY:The Mudland
+UID:c2dd983b-58cd-4951-90e6-e23c9f665b9e@c2dd.org
+URL:https://irunmag.gr/races/trail/the-mudland/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270221
+DESCRIPTION:9ο Trail Φανερωμένης Χιλιομοδίου\nLocation: Χιλιομόδι Κορινθίας\nDistances: 23k\, 10.5k\, 6k\, 2\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Χιλιομόδι Κορινθίας
+SUMMARY:9ο Trail Φανερωμένης Χιλιομοδίου
+UID:5340c09c-c5df-4b5b-8608-eeca749109c4@5340.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270523
+DESCRIPTION:15ο Skiathos Trail Run «Στα Μονοπάτια του Παπαδιαμάντη»\nLocation: Σκιάθος\nDistances: 24k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Σκιάθος
+SUMMARY:15ο Skiathos Trail Run «Στα Μονοπάτια του Παπαδιαμάντη»
+UID:891b3ef4-2306-438c-adbb-2199340fb4c7@891b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270221
+DESCRIPTION:12ο Lycabettus Run\nLocation: Αθήνα\nDistances: 11k\, 9k\, 5\, 5k\, 4k\nMore info: https://irunmag.gr/races/road-trail/12o-lycabettus-run/
+LOCATION:Αθήνα
+SUMMARY:12ο Lycabettus Run
+UID:a4d0f3b5-4a3d-4b42-976f-b7ed34c07acf@a4d0.org
+URL:https://irunmag.gr/races/road-trail/12o-lycabettus-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270214
+DESCRIPTION:10ο La Grande Course Αγίας Παρασκευής\nLocation: Αγία Παρασκευή Αττικής\nDistances: 11k\, 4.8k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αγία Παρασκευή Αττικής
+SUMMARY:10ο La Grande Course Αγίας Παρασκευής
+UID:a77565d2-d965-4a1d-86bf-eef094795dc0@a775.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270320
+DESCRIPTION:3ο Spetses Mountain Run\nLocation: Σπέτσες\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Σπέτσες
+SUMMARY:3ο Spetses Mountain Run
+UID:5b6fa5ee-b686-4427-adc3-fee77a59f47b@5b6f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270425
+DESCRIPTION:9ο Kissavos Mountain Race\nLocation: Αγιά Λάρισας\nDistances: 40k\, 21k\, 12k\, 1\, 5k\nMore info: https://irunmag.gr/news/9o-kissavos-marathon-race/
+LOCATION:Αγιά Λάρισας
+SUMMARY:9ο Kissavos Mountain Race
+UID:90687b51-49d8-4668-8cec-e45d3c453848@9068.org
+URL:https://irunmag.gr/news/9o-kissavos-marathon-race/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270516
+DESCRIPTION:7ο City Trail Αγρίνιο\nLocation: Αγρίνιο\nDistances: 16\, 4k\, 6k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αγρίνιο
+SUMMARY:7ο City Trail Αγρίνιο
+UID:cb116f67-9729-4e24-ae13-149252537466@cb11.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270516
+DESCRIPTION:7ος Αγώνας Δρόμου Φαλανναίων\nLocation: Φαλάνη Λάρισας\nDistances: 21k\, 5k\, 1k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Φαλάνη Λάρισας
+SUMMARY:7ος Αγώνας Δρόμου Φαλανναίων
+UID:4228af72-5015-4801-877f-99c7fadead74@4228.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271017
+DESCRIPTION:11ος Δρόμος του Γιοφυριού\nLocation: Αρτα\nDistances: 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αρτα
+SUMMARY:11ος Δρόμος του Γιοφυριού
+UID:bdbd3597-e1da-42ba-b517-8c72e8a74f98@bdbd.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:1ος Ημιμαραθώνιος Υμηττού\nLocation: Μονή του Άγιου Ιωάννη του Κυνηγού\nDistances: Αγία Παρασκευή\, 21k\, 9k\nMore info: https://irunmag.gr/races/road/1os-imimarathonios-ymittou/
+LOCATION:Μονή του Άγιου Ιωάννη του Κυνηγού
+SUMMARY:1ος Ημιμαραθώνιος Υμηττού
+UID:0dd3be4a-6b7d-431d-a9f1-00cb249a779e@0dd3.org
+URL:https://irunmag.gr/races/road/1os-imimarathonios-ymittou/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270214
+DESCRIPTION:12ο Τρέχω Για την Καρδιά του Παιδιού Fodele Run\nLocation: Φόδελε Ηρακλείου Κρήτης\nDistances: 10\, 5k\, 7k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Φόδελε Ηρακλείου Κρήτης
+SUMMARY:12ο Τρέχω Για την Καρδιά του Παιδιού Fodele Run
+UID:2f232368-52ed-4394-8fd0-40189f81515b@2f23.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:Dirfys Trail Run 2027\nLocation: 9-10/1\nDistances: Στενή Ευβοίας\, 30k\, 15k\, 5k\, 4k downhill\, 1k\nMore info: https://irunmag.gr/news/6o-dirfys-trail-run/
+LOCATION:9-10/1
+SUMMARY:Dirfys Trail Run 2027
+UID:555c8d61-c866-466f-a287-d896dc6f837c@555c.org
+URL:https://irunmag.gr/news/6o-dirfys-trail-run/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270328
+DESCRIPTION:3ο Amanitis Trail\nLocation: Αυγώνυμα Χίου\nDistances: 40k\, 21k\, 10k\, 5k\nMore info: https://irunmag.gr/race-calendar-2027
+LOCATION:Αυγώνυμα Χίου
+SUMMARY:3ο Amanitis Trail
+UID:20bd178e-3eb9-404c-9d40-febc571668b6@20bd.org
 END:VEVENT
 END:VCALENDAR
