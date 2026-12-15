@@ -10,6 +10,10 @@ on:
       - "scripts/irun_calendar_to_ics.py"
       - ".github/workflows/update-calendar.yml"
 
+# Set year
+env:
+  YEAR: 2027
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -34,16 +38,18 @@ jobs:
       # 4️⃣ Run the scraper
       - name: Scrape iRunMag and generate ICS
         run: python scripts/irun_calendar_to_ics.py
+        env:
+          YEAR: ${{ env.YEAR }}
 
       # 5️⃣ Commit and push updated .ics
       - name: Commit and push ICS file
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/irun_2027_calendar.ics
+          git add docs/irun_${YEAR}_calendar.ics
           git commit -m "Auto-update iRunMag calendar" || echo "No changes to commit"
           git push
 
       # 6️⃣ Debug: list files (optional)
       - name: Debug working directory
-        run: ls -la
+        run: ls -la docs/
